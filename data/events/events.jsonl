@@ -32,3 +32,16 @@
 {"ts": 1796290350.7438538, "user_id": "user_5", "variant": "B", "event": "signup_started"}
 {"ts": 1796290352.7491775, "user_id": "user_5", "variant": "B", "event": "signup_completed"}
 {"ts": 1796290353.5132346, "user_id": "user_5", "variant": "B", "event": "feature_used"}
+{"ts": 1796290557.5951693, "user_id": "user_4", "variant": "B", "event": "visit"}
+{"ts": 1796290557.9869409, "user_id": "user_4", "variant": "B", "event": "visit"}
+{"ts": 1796290559.261589, "user_id": "user_4", "variant": "B", "event": "signup_started"}
+{"ts": 1796290560.9678962, "user_id": "user_4", "variant": "B", "event": "signup_completed"}
+{"ts": 1796290561.7274961, "user_id": "user_4", "variant": "B", "event": "feature_used"}
+{"ts": 1796290565.895093, "user_id": "user_5", "variant": "B", "event": "visit"}
+{"ts": 1796290567.0844514, "user_id": "user_5", "variant": "B", "event": "signup_started"}
+{"ts": 1796290568.5301666, "user_id": "user_5", "variant": "B", "event": "signup_completed"}
+{"ts": 1796290569.5944858, "user_id": "user_5", "variant": "B", "event": "feature_used"}
+{"ts": 1796290575.1365576, "user_id": "user_8", "variant": "B", "event": "visit"}
+{"ts": 1796290576.3084202, "user_id": "user_8", "variant": "B", "event": "signup_started"}
+{"ts": 1796290578.9562647, "user_id": "user_8", "variant": "B", "event": "signup_completed"}
+{"ts": 1796290579.7667124, "user_id": "user_8", "variant": "B", "event": "feature_used"}
