@@ -45,3 +45,11 @@
 {"ts": 1796290576.3084202, "user_id": "user_8", "variant": "B", "event": "signup_started"}
 {"ts": 1796290578.9562647, "user_id": "user_8", "variant": "B", "event": "signup_completed"}
 {"ts": 1796290579.7667124, "user_id": "user_8", "variant": "B", "event": "feature_used"}
+{"ts": 1796290635.5796492, "user_id": "user_11", "variant": "B", "event": "visit"}
+{"ts": 1796290636.5443776, "user_id": "user_11", "variant": "B", "event": "signup_started"}
+{"ts": 1796290637.9520879, "user_id": "user_11", "variant": "B", "event": "signup_completed"}
+{"ts": 1796290638.9473422, "user_id": "user_11", "variant": "B", "event": "feature_used"}
+{"ts": 1796290645.1155043, "user_id": "user_15", "variant": "B", "event": "visit"}
+{"ts": 1796290646.055648, "user_id": "user_15", "variant": "B", "event": "signup_started"}
+{"ts": 1796290647.4145265, "user_id": "user_15", "variant": "B", "event": "signup_completed"}
+{"ts": 1796290648.2283332, "user_id": "user_15", "variant": "B", "event": "feature_used"}
