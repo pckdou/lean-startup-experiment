@@ -6,7 +6,6 @@
 - 기간: 2주 (Day0 ~ Day14)
 - 이벤트: visit, signup_started, signup_completed, feature_used
 - 데이터: data/events/events.jsonl
-- 리포트: 매주 월요일 자동 생성(docs/reports/)
 
 ## 일정
 | 기간 | 내용 |
